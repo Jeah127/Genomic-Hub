@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>BioGenomics Hub</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo1.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: BioGenomic Hub
+  * Template URL: https://bootstrapmade.com/BioGenomic Hub-free-medical-bootstrap-theme/
+  * Updated: Aug 07 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header sticky-top">
+
+    <div class="branding d-flex align-items-center">
+
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+          <!-- Uncomment the line below if you also wish to use an image logo -->
+          <img src="assets/img/logo1.png" alt="logo">
+          <h1 class="sitename">BioGenomics Hub</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero" class="active">Home<br></a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Genome Explorer</a></li>
+            <li><a href="#doctors">Research</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+        <a class="cta-btn d-none d-sm-block" href="#appointment">Risk Assessment</a>
+
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section light-background">
+
+      <img src="assets/img/bg2.png" alt="" data-aos="fade-in">
+
+      <div class="container position-relative">
+
+        <div class="welcome position-relative" data-aos="fade-down" data-aos-delay="100">
+          <h2 style="width: 50%; color: beige;">Advancing Bioinformatics & Genomic Research</h2>
+          <p style="color:rgb(172, 172, 172); width: 40%; margin-top: 30px; font-size: 1.2rem;">Exploring DNA sequencing, personalized medicine, and CRISPR technology for a healthier future</p>
+        </div><!-- End Welcome -->
+        
+        <a class="btn btn-outline-light" href="#" onclick="openVideoModal(); return false;" role="button">
+    ▶️ Explore Genomes
+</a>
+
+<!-- Video Modal -->
+<div id="videoModal" class="video-modal" style="display:none;">
+    <div class="video-modal-content">
+        <span class="video-close" onclick="closeVideoModal()">&times;</span>
+        <iframe id="videoFrame" width="100%" height="450" 
+                src="" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
+<script>
+function openVideoModal() {
+    const modal = document.getElementById('videoModal');
+    const iframe = document.getElementById('videoFrame');
+    iframe.src = 'https://www.youtube.com/embed/3fr4jBFs25s?autoplay=1';
+    modal.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+
+function closeVideoModal() {
+    const modal = document.getElementById('videoModal');
+    const iframe = document.getElementById('videoFrame');
+    iframe.src = '';
+    modal.style.display = 'none';
+    document.body.style.overflow = 'auto';
+}
+
+// Close modal when clicking outside
+window.onclick = function(event) {
+    const modal = document.getElementById('videoModal');
+    if (event.target == modal) {
+        closeVideoModal();
+    }
+}
+
+// Close modal with Escape key
+document.addEventListener('keydown', function(event) {
+    if (event.key === 'Escape') {
+        closeVideoModal();
+    }
+});
+</script>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container d-flex justify-content-center">
+        <div class="col-lg-6 content mx-auto text-center" data-aos="fade-up" data-aos-delay="100">
+            <h3>About Bioinformatics</h3>
+            
+            <p style="color:#000"> Bridging biology, technology, and data science for revolutionary healthcare solutions.</p>
+            
+          </v>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+<!-- Stats Section -->
+<section id="stats" class="stats section light-background">
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    
+    <div class="row gy-4 justify-content-center"> 
+      <div class="col-lg-3 col-md-6 d-flex flex-column justify-content-center align-items-center">
+        <i class="bi bi-capsule"></i>
+        <div class="stats-item">                                
+          <h5 class="mt-3 mb-3">Personalized Medicine</h5> 
+          <p>Tailoring treatment strategies based on individual genetic profiles maximizes therapeutic efficacy</p>
+        </div>
+      </div><!-- End Stats Item -->
+      
+      <div class="col-lg-3 col-md-6 d-flex flex-column justify-content-center align-items-center">
+        <i class="fa fa-flask"></i>
+        <div class="stats-item">
+          <h5 class="mt-3 mb-3">CRISPR Technology</h5>
+          <p>Revolutionary gene-editing capabilities enable precise DNA modifications, offering unprecedented potential</p>
+        </div>
+      </div><!-- End Stats Item -->
+      
+      <div class="col-lg-3 col-md-6 d-flex flex-column justify-content-center align-items-center">
+        <i class="fa fa-flask"></i>
+        <div class="stats-item">
+          <h5 class="mt-3 mb-3">🔬 DNA Sequencing</h5>
+          <p>Advanced sequencing technologies decode genetic information rapidly and accurately, enabling comprehensive analysis</p>
+        </div>
+      </div><!-- End Stats Item -->
+      
+    </div>
+  </div>
+</section>
+
+
+
+    </section><!-- /Services Section -->
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment section"
+
+      <!-- Disease Risk Assessment Tool -->
+<section id="risk-assessment" class="py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <div class="card shadow-lg">
+          <div class="card-header bg-primary text-white text-center py-4">
+            <h2><i class="fa fa-heartbeat"></i> Disease Risk Assessment Tool</h2>
+            <p class="mb-0">Answer a few questions to assess your health risks</p>
+          </div>
+          
+          <div class="card-body p-4">
+            <!-- Step Indicator -->
+            <div class="progress mb-4" style="height: 25px;">
+              <div id="progressBar" class="progress-bar bg-success" role="progressbar" style="width: 0%">
+                Step <span id="currentStep">1</span> of 5
+              </div>
+            </div>
+
+            <!-- Assessment Form -->
+            <form id="assessmentForm">
+              
+              <!-- Step 1: Basic Information -->
+              <div class="step active" id="step1">
+                <h4 class="mb-3">Basic Information</h4>
+                 <div class="mb-3">
+                  <label class="form-label">Name</label>
+                  <input type="String" class="form-control" id="name" min="18" max="120" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Age</label>
+                  <input type="number" class="form-control" id="age" min="18" max="120" required>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Gender</label>
+                  <select class="form-select" id="gender" required>
+                    <option value="">Select...</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Address</label>
+                  <input type="String" class="form-control" id="address" min="18" max="120" required>
+                </div>
+              </div>
+
+              <!-- Step 2: Family History -->
+              <div class="step" id="step2" style="display:none;">
+                <h4 class="mb-3">Family Medical History</h4>
+                <div class="mb-3">
+                  <label class="form-label">Has anyone in your immediate family had:</label>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="familyHeart" value="heart">
+                    <label class="form-check-label" for="familyHeart">Heart Disease</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="familyDiabetes" value="diabetes">
+                    <label class="form-check-label" for="familyDiabetes">Diabetes</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="familyCancer" value="cancer">
+                    <label class="form-check-label" for="familyCancer">Cancer</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="familyStroke" value="stroke">
+                    <label class="form-check-label" for="familyStroke">Stroke</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="familyNone" value="none">
+                    <label class="form-check-label" for="familyNone">None</label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 3: Lifestyle Factors -->
+              <div class="step" id="step3" style="display:none;">
+                <h4 class="mb-3">Lifestyle Factors</h4>
+                <div class="mb-3">
+                  <label class="form-label">Do you smoke?</label>
+                  <select class="form-select" id="smoking" required>
+                    <option value="">Select...</option>
+                    <option value="never">Never</option>
+                    <option value="former">Former smoker</option>
+                    <option value="current">Current smoker</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Exercise frequency (per week)</label>
+                  <select class="form-select" id="exercise" required>
+                    <option value="">Select...</option>
+                    <option value="none">None</option>
+                    <option value="1-2">1-2 times</option>
+                    <option value="3-4">3-4 times</option>
+                    <option value="5+">5+ times</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Diet quality</label>
+                  <select class="form-select" id="diet" required>
+                    <option value="">Select...</option>
+                    <option value="poor">Poor (fast food, processed)</option>
+                    <option value="average">Average (mixed)</option>
+                    <option value="good">Good (balanced)</option>
+                    <option value="excellent">Excellent (whole foods, plant-based)</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Step 4: Current Health -->
+              <div class="step" id="step4" style="display:none;">
+                <h4 class="mb-3">Current Health Status</h4>
+                <div class="mb-3">
+                  <label class="form-label">Do you have any of these conditions?</label>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="highBP" value="highBP">
+                    <label class="form-check-label" for="highBP">High Blood Pressure</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="highChol" value="highChol">
+                    <label class="form-check-label" for="highChol">High Cholesterol</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="obesity" value="obesity">
+                    <label class="form-check-label" for="obesity">Obesity/Overweight</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="prediabetes" value="prediabetes">
+                    <label class="form-check-label" for="prediabetes">Pre-diabetes</label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="healthNone" value="none">
+                    <label class="form-check-label" for="healthNone">None</label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 5: Genetic Testing -->
+              <div class="step" id="step5" style="display:none;">
+                <h4 class="mb-3">Genetic Information (Optional)</h4>
+                <div class="mb-3">
+                  <label class="form-label">Have you undergone genetic testing?</label>
+                  <select class="form-select" id="geneticTest">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                  </select>
+                </div>
+                <div class="mb-3" id="geneticResults" style="display:none;">
+                  <label class="form-label">Were any high-risk genetic markers identified?</label>
+                  <select class="form-select" id="geneticMarkers">
+                    <option value="no">No</option>
+                    <option value="yes">Yes</option>
+                    <option value="unknown">Unknown/Pending</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Navigation Buttons -->
+              <div class="d-flex justify-content-between mt-4">
+                <button type="button" class="btn btn-secondary" id="prevBtn" onclick="changeStep(-1)" style="display:none;">
+                  <i class="fa fa-arrow-left"></i> Previous
+                </button>
+                <button type="button" class="btn btn-primary" id="nextBtn" onclick="changeStep(1)">
+                  Next <i class="fa fa-arrow-right"></i>
+                </button>
+                <button type="button" class="btn btn-success" id="submitBtn" onclick="calculateRisk()" style="display:none;">
+                  <i class="fa fa-check-circle"></i> Get Results
+                </button>
+              </div>
+            </form>
+
+            <!-- Results Section -->
+            <div id="results" style="display:none;">
+              <hr class="my-4">
+              <h3 class="text-center mb-4">Your Risk Assessment Results</h3>
+              
+              <div class="alert alert-info">
+                <i class="fa fa-info-circle"></i> <strong>Disclaimer:</strong> This tool provides an estimate based on general risk factors. Always consult with a healthcare professional for personalized medical advice.
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <div class="card">
+                    <div class="card-body text-center">
+                      <h5><i class="fa fa-heart text-danger"></i> Cardiovascular Disease</h5>
+                      <div class="risk-meter mt-3">
+                        <h2 id="heartRisk" class="mb-0">--%</h2>
+                        <p class="risk-level" id="heartLevel"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <div class="card">
+                    <div class="card-body text-center">
+                      <h5><i class="fa fa-tint text-primary"></i> Type 2 Diabetes</h5>
+                      <div class="risk-meter mt-3">
+                        <h2 id="diabetesRisk" class="mb-0">--%</h2>
+                        <p class="risk-level" id="diabetesLevel"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <div class="card">
+                    <div class="card-body text-center">
+                      <h5><i class="fa fa-ribbon text-warning"></i> Cancer Risk</h5>
+                      <div class="risk-meter mt-3">
+                        <h2 id="cancerRisk" class="mb-0">--%</h2>
+                        <p class="risk-level" id="cancerLevel"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <div class="card">
+                    <div class="card-body text-center">
+                      <h5><i class="fa fa-brain text-info"></i> Stroke Risk</h5>
+                      <div class="risk-meter mt-3">
+                        <h2 id="strokeRisk" class="mb-0">--%</h2>
+                        <p class="risk-level" id="strokeLevel"></p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card mt-4 bg-light">
+                <div class="card-body">
+                  <h5><i class="fa fa-lightbulb"></i> Personalized Recommendations</h5>
+                  <ul id="recommendations" class="mb-0"></ul>
+                </div>
+              </div>
+
+              <div class="text-center mt-4">
+                <button class="btn btn-primary" onclick="downloadResults()">
+                  <i class="fa fa-download"></i> Download Report
+                </button>
+                <button class="btn btn-secondary" onclick="resetAssessment()">
+                  <i class="fa fa-redo"></i> Take Assessment Again
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<script>
+  let currentStep = 1;
+  const totalSteps = 5;
+
+  // Show genetic results field when "Yes" is selected
+  document.getElementById('geneticTest').addEventListener('change', function() {
+    document.getElementById('geneticResults').style.display = 
+      this.value === 'yes' ? 'block' : 'none';
+  });
+
+  function changeStep(direction) {
+    const current = document.getElementById('step' + currentStep);
+    
+    // Validate current step before moving forward
+    if (direction === 1) {
+      const inputs = current.querySelectorAll('input[required], select[required]');
+      let valid = true;
+      inputs.forEach(input => {
+        if (!input.value) {
+          valid = false;
+          input.classList.add('is-invalid');
+        } else {
+          input.classList.remove('is-invalid');
+        }
+      });
+      if (!valid) return;
+    }
+    
+    current.style.display = 'none';
+    currentStep += direction;
+    
+    const next = document.getElementById('step' + currentStep);
+    next.style.display = 'block';
+    
+    // Update progress bar
+    const progress = (currentStep / totalSteps) * 100;
+    document.getElementById('progressBar').style.width = progress + '%';
+    document.getElementById('currentStep').textContent = currentStep;
+    
+    // Update buttons
+    document.getElementById('prevBtn').style.display = currentStep === 1 ? 'none' : 'inline-block';
+    document.getElementById('nextBtn').style.display = currentStep === totalSteps ? 'none' : 'inline-block';
+    document.getElementById('submitBtn').style.display = currentStep === totalSteps ? 'inline-block' : 'none';
+  }
+
+  function calculateRisk() {
+    // Get form data
+    const age = parseInt(document.getElementById('age').value);
+    const smoking = document.getElementById('smoking').value;
+    const exercise = document.getElementById('exercise').value;
+    const diet = document.getElementById('diet').value;
+    
+    const familyHeart = document.getElementById('familyHeart').checked;
+    const familyDiabetes = document.getElementById('familyDiabetes').checked;
+    const familyCancer = document.getElementById('familyCancer').checked;
+    const familyStroke = document.getElementById('familyStroke').checked;
+    
+    const highBP = document.getElementById('highBP').checked;
+    const highChol = document.getElementById('highChol').checked;
+    const obesity = document.getElementById('obesity').checked;
+    const prediabetes = document.getElementById('prediabetes').checked;
+    
+    const geneticMarkers = document.getElementById('geneticMarkers').value;
+    
+    // Calculate risks (simplified algorithm)
+    let heartRisk = 15;
+    let diabetesRisk = 10;
+    let cancerRisk = 12;
+    let strokeRisk = 8;
+    
+    // Age factor
+    if (age > 50) { heartRisk += 15; strokeRisk += 12; cancerRisk += 10; }
+    if (age > 65) { heartRisk += 10; strokeRisk += 8; diabetesRisk += 8; }
+    
+    // Lifestyle factors
+    if (smoking === 'current') { heartRisk += 20; cancerRisk += 25; strokeRisk += 15; }
+    if (smoking === 'former') { heartRisk += 8; cancerRisk += 10; }
+    if (exercise === 'none') { heartRisk += 12; diabetesRisk += 15; }
+    if (diet === 'poor') { heartRisk += 10; diabetesRisk += 12; cancerRisk += 8; }
+    
+    // Family history
+    if (familyHeart) heartRisk += 15;
+    if (familyDiabetes) diabetesRisk += 20;
+    if (familyCancer) cancerRisk += 15;
+    if (familyStroke) strokeRisk += 15;
+    
+    // Current health
+    if (highBP) { heartRisk += 15; strokeRisk += 20; }
+    if (highChol) { heartRisk += 12; strokeRisk += 10; }
+    if (obesity) { heartRisk += 10; diabetesRisk += 18; }
+    if (prediabetes) diabetesRisk += 25;
+    
+    // Genetic factors
+    if (geneticMarkers === 'yes') {
+      heartRisk += 12; diabetesRisk += 12; cancerRisk += 15; strokeRisk += 10;
+    }
+    
+    // Cap at 100%
+    heartRisk = Math.min(heartRisk, 95);
+    diabetesRisk = Math.min(diabetesRisk, 95);
+    cancerRisk = Math.min(cancerRisk, 95);
+    strokeRisk = Math.min(strokeRisk, 95);
+    
+    // Display results
+    displayResults(heartRisk, diabetesRisk, cancerRisk, strokeRisk);
+    generateRecommendations(heartRisk, diabetesRisk, cancerRisk, strokeRisk, {
+      smoking, exercise, diet, highBP, highChol, obesity, prediabetes
+    });
+    
+    // Show results section
+    document.getElementById('assessmentForm').style.display = 'none';
+    document.getElementById('results').style.display = 'block';
+    
+    // Scroll to results
+    document.getElementById('results').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  function displayResults(heart, diabetes, cancer, stroke) {
+    // Heart
+    document.getElementById('heartRisk').textContent = heart + '%';
+    document.getElementById('heartLevel').textContent = getRiskLevel(heart);
+    document.getElementById('heartLevel').style.color = getRiskColor(heart);
+    
+    // Diabetes
+    document.getElementById('diabetesRisk').textContent = diabetes + '%';
+    document.getElementById('diabetesLevel').textContent = getRiskLevel(diabetes);
+    document.getElementById('diabetesLevel').style.color = getRiskColor(diabetes);
+    
+    // Cancer
+    document.getElementById('cancerRisk').textContent = cancer + '%';
+    document.getElementById('cancerLevel').textContent = getRiskLevel(cancer);
+    document.getElementById('cancerLevel').style.color = getRiskColor(cancer);
+    
+    // Stroke
+    document.getElementById('strokeRisk').textContent = stroke + '%';
+    document.getElementById('strokeLevel').textContent = getRiskLevel(stroke);
+    document.getElementById('strokeLevel').style.color = getRiskColor(stroke);
+  }
+
+  function getRiskLevel(risk) {
+    if (risk < 20) return 'Low Risk';
+    if (risk < 40) return 'Moderate Risk';
+    if (risk < 60) return 'Elevated Risk';
+    return 'High Risk';
+  }
+
+  function getRiskColor(risk) {
+    if (risk < 20) return '#28a745';
+    if (risk < 40) return '#ffc107';
+    if (risk < 60) return '#fd7e14';
+    return '#dc3545';
+  }
+
+  function generateRecommendations(heart, diabetes, cancer, stroke, factors) {
+    const recommendations = [];
+    
+    if (factors.smoking === 'current') {
+      recommendations.push('Quit smoking - this is the single most important step to reduce your risk');
+    }
+    if (factors.exercise === 'none' || factors.exercise === '1-2') {
+      recommendations.push('Increase physical activity to at least 150 minutes of moderate exercise per week');
+    }
+    if (factors.diet === 'poor' || factors.diet === 'average') {
+      recommendations.push('Improve diet quality with more fruits, vegetables, whole grains, and lean proteins');
+    }
+    if (factors.highBP) {
+      recommendations.push('Work with your doctor to manage blood pressure through medication and lifestyle changes');
+    }
+    if (factors.highChol) {
+      recommendations.push('Monitor and manage cholesterol levels through diet, exercise, and medication if needed');
+    }
+    if (factors.obesity) {
+      recommendations.push('Achieve and maintain a healthy weight through balanced nutrition and regular exercise');
+    }
+    if (factors.prediabetes) {
+      recommendations.push('Prevent progression to diabetes through weight loss, exercise, and blood sugar monitoring');
+    }
+    
+    recommendations.push('Schedule regular check-ups with your healthcare provider');
+    recommendations.push('Consider genetic counseling if you have strong family history of disease');
+    
+    const recList = document.getElementById('recommendations');
+    recList.innerHTML = '';
+    recommendations.forEach(rec => {
+      const li = document.createElement('li');
+      li.textContent = rec;
+      li.style.marginBottom = '10px';
+      recList.appendChild(li);
+    });
+  }
+
+  function downloadResults() {
+    alert('PDF download feature would be implemented here. Results would include your risk scores and personalized recommendations.');
+  }
+
+  function resetAssessment() {
+    currentStep = 1;
+    document.getElementById('assessmentForm').reset();
+    document.getElementById('assessmentForm').style.display = 'block';
+    document.getElementById('results').style.display = 'none';
+    
+    // Reset to step 1
+    for (let i = 1; i <= totalSteps; i++) {
+      document.getElementById('step' + i).style.display = i === 1 ? 'block' : 'none';
+    }
+    
+    document.getElementById('progressBar').style.width = '20%';
+    document.getElementById('currentStep').textContent = '1';
+    document.getElementById('prevBtn').style.display = 'none';
+    document.getElementById('nextBtn').style.display = 'inline-block';
+    document.getElementById('submitBtn').style.display = 'none';
+  }
+</script>
+ 
+<!-- Appointment Section -->
+<section id="appointment" class="appointment section">
+  <div class="container section-title" data-aos="fade-up">
+    <h2>Book a Consultation</h2>
+    <p>Schedule your genomic research consultation or sequencing service appointment</p>
+  </div>
+
+  <div class="container" data-aos="fade-up" data-aos-delay="100">
+    <form id="appointmentForm" class="php-email-form" onsubmit="return false;">
+      <div class="row">
+        <div class="col-md-4 form-group">
+          <input type="text" name="name" class="form-control" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="col-md-4 form-group mt-3 mt-md-0">
+          <input type="email" class="form-control" name="email" id="email" placeholder="Your Email" required>
+        </div>
+        <div class="col-md-4 form-group mt-3 mt-md-0">
+          <input type="tel" class="form-control" name="phone" id="phone" placeholder="Your Phone" required>
+        </div>
+      </div>
+      
+      <div class="row">
+        <div class="col-md-4 form-group mt-3">
+          <input type="datetime-local" name="date" class="form-control datepicker" id="date" required>
+        </div>
+        <div class="col-md-4 form-group mt-3">
+          <select name="department" id="department" class="form-select" required>
+            <option value="">Select Service</option>
+            <option value="Genome Sequencing">Whole Genome Sequencing</option>
+            <option value="Exome Sequencing">Exome Sequencing</option>
+            <option value="RNA Sequencing">RNA Sequencing</option>
+            <option value="CRISPR Services">CRISPR Gene Editing</option>
+            <option value="Data Analysis">Bioinformatics Analysis</option>
+            <option value="Consultation">Research Consultation</option>
+          </select>
+        </div>
+        <div class="col-md-4 form-group mt-3">
+          <select name="doctor" id="doctor" class="form-select" required>
+            <option value="">Select Specialist</option>
+            <option value="Dr. Sarah Chen">Dr. Sarah Chen - Genomics</option>
+            <option value="Dr. Michael Torres">Dr. Michael Torres - Bioinformatics</option>
+            <option value="Dr. Emily Rodriguez">Dr. Emily Rodriguez - CRISPR Technology</option>
+            <option value="Dr. James Wilson">Dr. James Wilson - Data Analysis</option>
+            <option value="Dr. Lisa Anderson">Dr. Lisa Anderson - Personalized Medicine</option>
+          </select>
+        </div>
+      </div>
+      
+      <div class="form-group mt-3">
+        <textarea class="form-control" name="message" rows="5" placeholder="Message (Optional - Describe your research needs or questions)"></textarea>
+      </div>
+      
+      <div class="mt-3">
+        <div class="loading" style="display:none;">
+          <span class="spinner-border spinner-border-sm me-2"></span>
+          Processing your appointment request...
+        </div>
+        <div class="error-message" style="display:none;"></div>
+        <div class="sent-message" style="display:none;"></div>
+        <div class="text-center">
+          <button type="button" id="submitBtn" onclick="handleAppointmentSubmit()">Book Appointment</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<script>
+function handleAppointmentSubmit() {
+    const form = document.getElementById('appointmentForm');
+    const loading = document.querySelector('.loading');
+    const errorMessage = document.querySelector('.error-message');
+    const sentMessage = document.querySelector('.sent-message');
+    const submitBtn = document.getElementById('submitBtn');
+    
+    // Hide all messages
+    loading.style.display = 'block';
+    errorMessage.style.display = 'none';
+    sentMessage.style.display = 'none';
+    submitBtn.disabled = true;
+    
+    // Get form values
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const date = document.getElementById('date').value;
+    const department = document.getElementById('department').value;
+    const doctor = document.getElementById('doctor').value;
+    const message = document.querySelector('textarea[name="message"]').value.trim();
+    
+    // Simulate processing delay
+    setTimeout(() => {
+        loading.style.display = 'none';
+        
+        // Email validation
+        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailRegex.test(email)) {
+            errorMessage.innerHTML = '<i class="bi bi-exclamation-triangle me-2"></i>Please enter a valid email address.';
+            errorMessage.style.display = 'block';
+            submitBtn.disabled = false;
+            return;
+        }
+        
+        // Phone validation
+        if (phone.length < 7) {
+            errorMessage.innerHTML = '<i class="bi bi-exclamation-triangle me-2"></i>Please enter a valid phone number.';
+            errorMessage.style.display = 'block';
+            submitBtn.disabled = false;
+            return;
+        }
+        
+        // Date validation
+        const selectedDate = new Date(date);
+        const now = new Date();
+        if (selectedDate <= now) {
+            errorMessage.innerHTML = '<i class="bi bi-exclamation-triangle me-2"></i>Please select a future date and time.';
+            errorMessage.style.display = 'block';
+            submitBtn.disabled = false;
+            return;
+        }
+        
+        // Create appointment object
+        const appointmentData = {
+            id: 'APT-' + Date.now(),
+            name: name,
+            email: email,
+            phone: phone,
+            date: date,
+            service: department,
+            specialist: doctor,
+            message: message,
+            status: 'Pending',
+            createdAt: new Date().toISOString()
+        };
+        
+        // Log to console (for demonstration)
+        console.log('📋 Appointment Details:');
+        console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+        console.log('Appointment ID:', appointmentData.id);
+        console.log('Patient Name:', appointmentData.name);
+        console.log('Email:', appointmentData.email);
+        console.log('Phone:', appointmentData.phone);
+        console.log('Date & Time:', new Date(appointmentData.date).toLocaleString());
+        console.log('Service:', appointmentData.service);
+        console.log('Specialist:', appointmentData.specialist);
+        console.log('Message:', appointmentData.message || 'N/A');
+        console.log('Status:', appointmentData.status);
+        console.log('━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━');
+        
+        // Show success message
+        sentMessage.innerHTML = `
+            <div style="text-align: left;">
+                <i class="bi bi-check-circle me-2"></i><strong>Appointment Booked Successfully!</strong>
+                <hr style="margin: 10px 0;">
+                <small><strong>Appointment ID:</strong> ${appointmentData.id}</small><br>
+                <small><strong>Service:</strong> ${appointmentData.service}</small><br>
+                <small><strong>Specialist:</strong> ${appointmentData.specialist}</small><br>
+                <small><strong>Date:</strong> ${new Date(appointmentData.date).toLocaleString()}</small><br>
+                <small style="color: #666;">A confirmation email will be sent to ${appointmentData.email}</small>
+            </div>
+        `;
+        sentMessage.style.display = 'block';
+        
+        // Reset form
+        form.reset();
+        submitBtn.disabled = false;
+        
+        // Scroll to success message
+        sentMessage.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        
+        // Hide success message after 10 seconds
+        setTimeout(() => {
+            sentMessage.style.display = 'none';
+        }, 10000);
+        
+    }, 1500);
+}
+
+// Prevent form submission on Enter key
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('appointmentForm');
+    if (form) {
+        form.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' && e.target.type !== 'textarea') {
+                e.preventDefault();
+                handleAppointmentSubmit();
+            }
+        });
+    }
+});
+</script>                           
+
+    <!-- Departments Section -->
+    <section id="departments" class="departments section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Departments</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-3">
+            <ul class="nav nav-tabs flex-column">
+              <li class="nav-item">
+                <a class="nav-link active show" data-bs-toggle="tab" href="#departments-tab-1">Genomics</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-2">Transcriptomic</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-3">Mocelular Biology</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-4">Genetic Engineering</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" data-bs-toggle="tab" href="#departments-tab-5">Computational Biology</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-9 mt-4 mt-lg-0">
+            <div class="tab-content">
+              <div class="tab-pane active show" id="departments-tab-1">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Genomics</h3>
+                    <p class="fst-italic">The forefront of modern biological and biomedical research, focusing on the structure, function, evolution, and mapping of genomes. By studying the complete set of DNA within an organism, genomics enables researchers to understand the genetic blueprint that drives biological processes, health, disease, and evolution.</p>
+                    <p>Closely linked to genomics are several interdisciplinary fields that together form the foundation of systems-level biological research.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/genomic.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-2">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Transcriptomic</h3>
+                    <p class="fst-italic">Transcriptionomics focuses on the study of the transcriptome—the complete set of RNA transcripts produced by the genome under specific conditions. By analyzing gene expression patterns, transcriptionomics helps uncover how genes are regulated, how cells respond to environmental changes, and how diseases such as cancer alter normal transcriptional programs.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-2.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-3">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Mocelular Biology</h3>
+                    <p class="fst-italic">Molecular biology delves into the molecular mechanisms that govern the structure and function of biological macromolecules, particularly DNA, RNA, and proteins.</p>
+                    <p>It provides essential tools and knowledge for understanding gene replication, transcription, translation, and regulation at the molecular level, forming the backbone of both basic and applied biological sciences.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-3.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-4">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Genetic Engineering</h3>
+                    <p class="fst-italic">Genetic engineering involves the direct manipulation of an organism's genome using biotechnology. This includes techniques such as CRISPR-Cas9, recombinant DNA technology, and gene cloning.</p>
+                    <p>It plays a crucial role in developing genetically modified organisms (GMOs), gene therapy strategies, and synthetic biology innovations aimed at improving agriculture, medicine, and industrial processes.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-4.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+              <div class="tab-pane" id="departments-tab-5">
+                <div class="row">
+                  <div class="col-lg-8 details order-2 order-lg-1">
+                    <h3>Computational Biology</h3>
+                    <p class="fst-italic">Computational biology applies algorithms, statistical models, and data analysis techniques to interpret large-scale biological data.</p>
+                    <p>In the era of big data, computational biology is indispensable for handling complex datasets generated by genomics, transcriptomics, proteomics, and other high-throughput technologies. It enables predictive modeling, comparative genomics, and insights into evolutionary biology, disease mechanisms, and personalized medicine.</p>
+                  </div>
+                  <div class="col-lg-4 text-center order-1 order-lg-2">
+                    <img src="assets/img/departments-5.jpg" alt="" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Departments Section -->
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Doctors</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/doctors/doctors-1.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Walter White</h4>
+                <span>Chief Medical Officer</span>
+                <p>Explicabo voluptatem mollitia et repellat qui dolorum quasi</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/doctors/doctors-2.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Sarah Jhonson</h4>
+                <span>Anesthesiologist</span>
+                <p>Aut maiores voluptates amet et quis praesentium qui senda para</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/doctors/doctors-3.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>William Anderson</h4>
+                <span>Cardiology</span>
+                <p>Quisquam facilis cum velit laborum corrupti fuga rerum quia</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="team-member d-flex align-items-start">
+              <div class="pic"><img src="assets/img/doctors/doctors-4.jpg" class="img-fluid" alt=""></div>
+              <div class="member-info">
+                <h4>Amanda Jepson</h4>
+                <span>Neurosurgeon</span>
+                <p>Dolorum tempora officiis odit laborum officiis et et accusamus</p>
+                <div class="social">
+                  <a href=""><i class="bi bi-twitter-x"></i></a>
+                  <a href=""><i class="bi bi-facebook"></i></a>
+                  <a href=""><i class="bi bi-instagram"></i></a>
+                  <a href=""> <i class="bi bi-linkedin"></i> </a>
+                </div>
+              </div>
+            </div>
+          </div><!-- End Team Member -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Doctors Section -->
+
+    <!-- Faq Section -->
+    <section id="faq" class="faq section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Frequently Asked Questions</h2>
+        <p>Get answers to common questions about bioinformatics and genomics.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row justify-content-center">
+
+          <div class="col-lg-10" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+
+
+              <div class="faq-item">
+                <h3>What is bioinformatics?<h3>
+                <div class="faq-content">
+                  <p>Bioinformatics is an interdisciplinary field that combines biology, computer science, and statistics to analyze and interpret biological data, particularly genetic and genomic information.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>How long does genome sequencing take?</h3>
+                <div class="faq-content">
+                  <p>Depending on the type of sequencing, results can be available in 2-8 weeks. Whole genome sequencing typically takes 4-6 weeks, while targeted panels may be completed in 2-3 weeks.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Is my genetic data secure?</h3>
+                <div class="faq-content">
+                  <p>Yes, we employ bank-level encryption and comply with HIPAA regulations to ensure your genetic information remains private and secure.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Can I access my raw genomic data?</h3>
+                <div class="faq-content">
+                  <p>Absolutely. You have full access to download your raw sequencing data in standard formats (FASTQ, VCF, BAM) for your own analysis.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>What is CRISPR gene editing?</h3>
+                <div class="faq-content">
+                  <p>CRISPR is a revolutionary technology that allows precise editing of DNA sequences. It has applications in treating genetic diseases, developing new therapies, and advancing biological research.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right"></i>
+              </div><!-- End Faq item-->
+
+            </div>
+
+          </div><!-- End Faq Column-->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Faq Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <div class="container">
+
+        <div class="row align-items-center">
+
+          <div class="col-lg-5 info" data-aos="fade-up" data-aos-delay="100">
+            <h3>Testimonials</h3>
+            <p>
+              Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+              velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.
+            </p>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="swiper init-swiper">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 600,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "slidesPerView": "auto",
+                  "pagination": {
+                    "el": ".swiper-pagination",
+                    "type": "bullets",
+                    "clickable": true
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Saul Goodman</h3>
+                        <h4>Ceo &amp; Founder</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Proin iaculis purus consequat sem cure digni ssim donec porttitora entum suscipit rhoncus. Accusantium quam, ultricies eget id, aliquam eget nibh et. Maecen aliquam, risus at semper.</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Sara Wilsson</h3>
+                        <h4>Designer</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Export tempor illum tamen malis malis eram quae irure esse labore quem cillum quid cillum eram malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim culpa.</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Jena Karlis</h3>
+                        <h4>Store Owner</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Enim nisi quem export duis labore cillum quae magna enim sint quorum nulla quem veniam duis minim tempor labore quem eram duis noster aute amet eram fore quis sint minim.</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>Matt Brandon</h3>
+                        <h4>Freelancer</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat minim velit minim dolor enim duis veniam ipsum anim magna sunt elit fore quem dolore labore illum veniam.</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+                <div class="swiper-slide">
+                  <div class="testimonial-item">
+                    <div class="d-flex">
+                      <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img flex-shrink-0" alt="">
+                      <div>
+                        <h3>John Larson</h3>
+                        <h4>Entrepreneur</h4>
+                        <div class="stars">
+                          <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <p>
+                      <i class="bi bi-quote quote-icon-left"></i>
+                      <span>Quis quorum aliqua sint quem legam fore sunt eram irure aliqua veniam tempor noster veniam enim culpa labore duis sunt culpa nulla illum cillum fugiat legam esse veniam culpa fore nisi cillum quid.</span>
+                      <i class="bi bi-quote quote-icon-right"></i>
+                    </p>
+                  </div>
+                </div><!-- End testimonial item -->
+
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Gallery</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="container-fluid" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-0">
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-1.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-1.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-2.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-2.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-3.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-3.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-4.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-4.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-5.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-5.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-6.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-6.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-7.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-7.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+          <div class="col-lg-3 col-md-4">
+            <div class="gallery-item">
+              <a href="assets/img/gallery/gallery-8.jpg" class="glightbox" data-gallery="images-gallery">
+                <img src="assets/img/gallery/gallery-8.jpg" alt="" class="img-fluid">
+              </a>
+            </div>
+          </div><!-- End Gallery Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Gallery Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><!-- End Section Title -->
+
+      <div class="mb-5" data-aos="fade-up" data-aos-delay="200">
+        <iframe style="border:0; width: 100%; height: 270px;" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d48389.78314118045!2d-74.006138!3d40.710059!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown%20Conference%20Center!5e0!3m2!1sen!2sus!4v1676961268712!5m2!1sen!2sus" frameborder="0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div><!-- End Google Maps -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4">
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-geo-alt flex-shrink-0"></i>
+              <div>
+                <h3>Location</h3>
+                <p>A108 Adam Street, New York, NY 535022</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-telephone flex-shrink-0"></i>
+              <div>
+                <h3>Call Us</h3>
+                <p>+1 5589 55488 55</p>
+              </div>
+            </div><!-- End Info Item -->
+
+            <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+              <i class="bi bi-envelope flex-shrink-0"></i>
+              <div>
+                <h3>Email Us</h3>
+                <p>info@example.com</p>
+              </div>
+            </div><!-- End Info Item -->
+
+          </div>
+
+          <div class="col-lg-8">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer light-background">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">BioGenomic Hub</span>
+          </a>
+          <div class="footer-contact pt-3">
+            <p>A108 Adam Street</p>
+            <p>New York, NY 535022</p>
+            <p class="mt-3"><strong>Phone:</strong> <span>+1 5589 55488 55</span></p>
+            <p><strong>Email:</strong> <span>info@example.com</span></p>
+          </div>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Useful Links</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">Privacy policy</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Our Services</h4>
+          <ul>
+            <li><a href="#">Web Design</a></li>
+            <li><a href="#">Web Development</a></li>
+            <li><a href="#">Product Management</a></li>
+            <li><a href="#">Marketing</a></li>
+            <li><a href="#">Graphic Design</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Hic solutasetp</h4>
+          <ul>
+            <li><a href="#">Molestiae accusamus iure</a></li>
+            <li><a href="#">Excepturi dignissimos</a></li>
+            <li><a href="#">Suscipit distinctio</a></li>
+            <li><a href="#">Dilecta</a></li>
+            <li><a href="#">Sit quas consectetur</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 footer-links">
+          <h4>Nobis illum</h4>
+          <ul>
+            <li><a href="#">Ipsam</a></li>
+            <li><a href="#">Laudantium dolorum</a></li>
+            <li><a href="#">Dinera</a></li>
+            <li><a href="#">Trodelas</a></li>
+            <li><a href="#">Flexo</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">BioGenomic Hub</strong> <span>All Rights Reserved</span></p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a href=“https://themewagon.com>ThemeWagon
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
